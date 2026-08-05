@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "PropScale",
+    "slug": "propscale",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./client/public/favicon.ico",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./client/public/favicon.ico",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.propscale.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./client/public/favicon.ico",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.propscale.app"
+    },
+    "web": {
+      "favicon": "./client/public/favicon.ico"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow PropScale to access your camera"
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow PropScale to access your photos",
+          "savePhotosPermission": "Allow PropScale to save photos",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "propscale-app"
+      }
+    }
+  }
+}
