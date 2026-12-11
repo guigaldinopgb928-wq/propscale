@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PropScale</string>
+    <string name="title_activity_main">PropScale</string>
+    <string name="package_name">com.propscale.app</string>
+    <string name="custom_url_scheme">com.propscale.app</string>
+</resources>
