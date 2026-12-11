@@ -117,7 +117,7 @@ Implementação de controle de acesso restritivo ao painel de administração.
 - `client/src/pages/Admin.tsx`
 
 ### Restrições
-- Apenas usuário com ID:3 pode acessar
+- Apenas a conta de administrador pode acessar (hoje verificada por um ID fixo; a troca por controle de acesso por papel está nos próximos passos do README)
 - Redirecionamento automático para /chat se não autorizado
 - Verificação em todas as queries tRPC
 
